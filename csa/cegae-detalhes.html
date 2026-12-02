@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="CSA, Controle de Saída de Alunos, IFB, SUAP">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Detalhes da Solicitação - CSA</title>
+</head>
+<body>
+
+    <!-- menu lateral -->
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-botao">☰</label>
+
+    <div class="menu">
+        <a href="index.html">Meus Alunos</a>
+        <a href="acompanhamento.html">Acompanhamento</a>
+        <a href="cegae-solicitacoes.html">Painel CEGAE</a>
+        <a href="portaria-saidas.html">Painel de Saídas</a>
+    </div>
+
+
+    <!-- conteudo principal -->
+    <main class="conteudo">
+
+        <!-- titulo da pagina -->
+        <div class="topo">
+
+            <div>
+                <p class="caminho">Início &gt; Controle de Saída de Alunos &gt; Painel CEGAE</p>
+                <h1>CSA - Controle de Saída de Alunos</h1>
+            </div>
+
+            <a class="botao botao-contorno" href="cegae-solicitacoes.html">Voltar</a>
+
+        </div>
+
+
+        <!-- detalhes da solicitacao -->
+        <section class="detalhes">
+
+            <!-- dados do aluno -->
+            <div class="cartao aluno">
+
+                <img src="img/avatar.svg" alt="Foto do aluno João Silva">
+
+                <div>
+                    <h2>João Silva</h2>
+                    <p>Curso: Técnico em Informática</p>
+                    <p>Turma: 2º Ano</p>
+                    <p>Matrícula: 2024101234</p>
+                </div>
+
+            </div>
+
+
+            <!-- informacoes da retirada -->
+            <div class="cartao">
+
+                <h2>Informações da Retirada</h2>
+
+                <p>Data da retirada: 14/11/2026</p>
+                <p>Horário solicitado: 14:30</p>
+                <p>Motivo: Consulta médica</p>
+                <p>Solicitação enviada em: 13/11/2026</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- documento anexado -->
+        <section class="cartao">
+
+            <h2>Documento Anexado</h2>
+
+            <div class="documento">
+
+                <div>
+                    <strong>Atestado_Médico.pdf</strong>
+                    <p>245 KB</p>
+                </div>
+
+                <a class="botao botao-contorno" href="#">Baixar</a>
+
+            </div>
+
+        </section>
+
+
+        <!-- decisao do CEGAE -->
+        <section class="cartao">
+
+            <h2>Decisão do CEGAE</h2>
+
+            <p>Após analisar as informações, escolha uma opção:</p>
+
+            <div class="decisao-botoes">
+
+                <a class="botao" href="#aprovada">Aprovar Solicitação</a>
+
+                <a class="botao botao-vermelho" href="#rejeitar">Rejeitar Solicitação</a>
+
+            </div>
+
+        </section>
+
+
+        <!-- formulario de rejeicao -->
+        <section class="cartao mensagem" id="rejeitar">
+
+            <form action="#rejeitada" method="get">
+
+                <label for="motivo-rejeicao">
+                    <strong>Motivo da rejeição</strong> (obrigatório)
+                </label>
+
+                <textarea name="motivo-rejeicao" id="motivo-rejeicao" required></textarea>
+
+                <button class="botao botao-vermelho" type="submit">
+                    Confirmar Rejeição
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- mensagem de aprovacao -->
+        <div class="aviso mensagem" id="aprovada">
+
+            <p>
+                Solicitação #CSA-2026-00123 aprovada.
+                O responsável será notificado.
+                <a href="cegae-solicitacoes.html">Voltar para a lista</a>
+            </p>
+
+        </div>
+
+
+        <!-- mensagem de rejeicao -->
+        <div class="aviso mensagem" id="rejeitada">
+
+            <p>
+                Solicitação #CSA-2026-00123 rejeitada.
+                O responsável será notificado com o motivo.
+                <a href="cegae-solicitacoes.html">Voltar para a lista</a>
+            </p>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

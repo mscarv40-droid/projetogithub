@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="CSA, Controle de Saída de Alunos, IFB, SUAP">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Solicitações de Retirada - CSA</title>
+</head>
+<body>
+
+    <!-- menu lateral -->
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-botao">☰</label>
+
+    <div class="menu">
+        <a href="index.html">Meus Alunos</a>
+        <a href="acompanhamento.html">Acompanhamento</a>
+        <a href="cegae-solicitacoes.html">Painel CEGAE</a>
+        <a href="portaria-saidas.html">Painel de Saídas</a>
+    </div>
+
+
+    <!-- conteudo principal -->
+    <main class="conteudo">
+
+        <!-- titulo da pagina -->
+        <p class="caminho">Início &gt; Controle de Saída de Alunos &gt; Painel CEGAE</p>
+        <h1>Solicitação de Retirada</h1>
+
+
+        <!-- filtros de pesquisa -->
+        <form class="filtros" action="cegae-solicitacoes.html" method="get">
+
+            <div>
+                <label for="periodo">Período</label>
+                <input type="date" name="periodo" id="periodo">
+            </div>
+
+            <div>
+                <label for="status">Status</label>
+
+                <select name="status" id="status">
+                    <option value="">Todos os status</option>
+                    <option value="analise">Em análise</option>
+                    <option value="aprovado">Aprovado</option>
+                    <option value="rejeitado">Rejeitado</option>
+                    <option value="aguardando">Aguardando</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="aluno">Aluno</label>
+                <input type="text" name="aluno" id="aluno" placeholder="Buscar por nome...">
+            </div>
+
+            <button class="botao" type="submit">Filtrar</button>
+
+        </form>
+
+
+        <!-- tabela de solicitacoes -->
+        <section class="cartao">
+
+            <div class="tabela-area">
+
+                <table>
+
+                    <!-- cabecalho da tabela -->
+                    <tr>
+                        <th>Nº da Solicitação</th>
+                        <th>Aluno</th>
+                        <th>Data/Horário</th>
+                        <th>Status</th>
+                        <th>Ações</th>
+                    </tr>
+
+
+                    <!-- solicitacao 1 -->
+                    <tr>
+                        <td>
+                            <strong>#CSA-2026-00123</strong>
+                        </td>
+
+                        <td>
+                            <strong>João Silva</strong>
+                            <small>Técnico em Informática</small>
+                        </td>
+
+                        <td>
+                            <strong>14/11/2026</strong>
+                            <small>14:30</small>
+                        </td>
+
+                        <td>
+                            <span class="selo selo-analise">Em Análise</span>
+                        </td>
+
+                        <td>
+                            <a class="botao botao-contorno" href="cegae-detalhes.html">Ver Detalhes</a>
+                        </td>
+                    </tr>
+
+
+                    <!-- solicitacao 2 -->
+                    <tr>
+                        <td>
+                            <strong>#CSA-2026-00122</strong>
+                        </td>
+
+                        <td>
+                            <strong>Maria Almeida</strong>
+                            <small>Técnico em Administração</small>
+                        </td>
+
+                        <td>
+                            <strong>14/11/2026</strong>
+                            <small>16:00</small>
+                        </td>
+
+                        <td>
+                            <span class="selo selo-aprovado">Aprovado</span>
+                        </td>
+
+                        <td>
+                            <a class="botao botao-contorno" href="cegae-detalhes.html">Ver Detalhes</a>
+                        </td>
+                    </tr>
+
+
+                    <!-- solicitacao 3 -->
+                    <tr>
+                        <td>
+                            <strong>#CSA-2026-00121</strong>
+                        </td>
+
+                        <td>
+                            <strong>Carlos Pereira</strong>
+                            <small>Técnico em Redes</small>
+                        </td>
+
+                        <td>
+                            <strong>13/11/2026</strong>
+                            <small>15:00</small>
+                        </td>
+
+                        <td>
+                            <span class="selo selo-rejeitado">Rejeitado</span>
+                        </td>
+
+                        <td>
+                            <a class="botao botao-contorno" href="cegae-detalhes.html">Ver Detalhes</a>
+                        </td>
+                    </tr>
+
+
+                    <!-- solicitacao 4 -->
+                    <tr>
+                        <td>
+                            <strong>#CSA-2026-00120</strong>
+                        </td>
+
+                        <td>
+                            <strong>Fernanda Costa</strong>
+                            <small>Técnico em Informática</small>
+                        </td>
+
+                        <td>
+                            <strong>13/11/2026</strong>
+                            <small>17:30</small>
+                        </td>
+
+                        <td>
+                            <span class="selo selo-aguardando">Aguardando</span>
+                        </td>
+
+                        <td>
+                            <a class="botao botao-contorno" href="cegae-detalhes.html">Ver Detalhes</a>
+                        </td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+
+            <!-- paginacao -->
+            <div class="paginacao">
+
+                <p>Mostrando 1-4 de 4 solicitações</p>
+
+                <div>
+                    <span>&lt;</span>
+                    <span class="pagina-atual">1</span>
+                    <span>&gt;</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

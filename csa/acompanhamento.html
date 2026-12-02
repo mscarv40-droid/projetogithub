@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="CSA, Controle de Saída de Alunos, IFB, SUAP">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Acompanhamento da Solicitação - CSA</title>
+</head>
+<body>
+
+    <!-- menu lateral -->
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-botao">☰</label>
+
+    <div class="menu">
+        <a href="index.html">Meus Alunos</a>
+        <a href="acompanhamento.html">Acompanhamento</a>
+        <a href="cegae-solicitacoes.html">Painel CEGAE</a>
+        <a href="portaria-saidas.html">Painel de Saídas</a>
+    </div>
+
+
+    <!-- conteudo principal -->
+    <main class="conteudo">
+
+        <!-- titulo da pagina -->
+        <div class="topo">
+            <div>
+                <p class="caminho">Início &gt; Atividades Estudantis &gt; Controle de Saída de Alunos</p>
+                <h1>Acompanhamento da Solicitação</h1>
+            </div>
+
+            <a class="botao botao-contorno" href="index.html">Voltar</a>
+        </div>
+
+
+        <!-- informacoes da solicitacao -->
+        <section class="cartao protocolo-info">
+
+            <div class="aluno">
+                <img src="img/avatar.svg" alt="Foto do aluno João Silva">
+
+                <div>
+                    <h2>João Silva</h2>
+                    <p>Curso: Técnico em Informática</p>
+                    <p>Turma: 2º Ano</p>
+                    <p>Matrícula: 2024101234</p>
+                </div>
+            </div>
+
+            <div class="protocolo">
+                <p>
+                    <strong>Solicitação nº:</strong>
+                    <span class="numero">#CSA-2026-00123</span>
+                </p>
+
+                <p><strong>Data da solicitação:</strong> 14/11/2026 às 14:30</p>
+
+                <span class="selo selo-aguardando-analise selo-aprovado">
+                    Em análise pelo CEGAE
+                </span>
+            </div>
+
+        </section>
+
+
+        <!-- linha do tempo -->
+        <section class="cartao">
+
+            <h2>Linha do Tempo</h2>
+
+            <div class="linha-tempo">
+
+                <!-- etapa 1 -->
+                <div class="etapa etapa-concluida">
+                    <div class="icone">✓</div>
+
+                    <div>
+                        <p class="etapa-titulo">Solicitação Enviada</p>
+                        <small>14/11/2026 às 14:30</small>
+                    </div>
+                </div>
+
+
+                <!-- etapa 2 -->
+                <div class="etapa etapa-ativa">
+                    <div class="icone">◷</div>
+
+                    <div>
+                        <p class="etapa-titulo">Em Análise pelo CEGAE</p>
+                        <small>Aguardando decisão da instituição</small>
+                    </div>
+                </div>
+
+
+                <!-- etapa 3 -->
+                <div class="etapa etapa-pendente">
+                    <div class="icone">✓</div>
+
+                    <div>
+                        <p class="etapa-titulo">Solicitação Aprovada</p>
+                    </div>
+                </div>
+
+
+                <!-- etapa 4 -->
+                <div class="etapa etapa-pendente">
+                    <div class="icone">→</div>
+
+                    <div>
+                        <p class="etapa-titulo">Aluno em Processo de Saída</p>
+                    </div>
+                </div>
+
+
+                <!-- etapa 5 -->
+                <div class="etapa etapa-pendente">
+                    <div class="icone">✓</div>
+
+                    <div>
+                        <p class="etapa-titulo">Saída Confirmada</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- aviso -->
+        <div class="aviso">
+            <p><strong>O que esperar?</strong></p>
+            <p>
+                Sua solicitação está em análise pelo CEGAE.
+                Você será notificado assim que houver uma atualização no status.
+            </p>
+        </div>
+
+    </main>
+
+</body>
+</html>

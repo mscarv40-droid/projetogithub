@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="CSA, Controle de Saída de Alunos, IFB, SUAP">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Painel de Saídas - CSA</title>
+</head>
+<body>
+
+    <!-- menu lateral -->
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-botao">☰</label>
+
+    <div class="menu">
+        <a href="index.html">Meus Alunos</a>
+        <a href="acompanhamento.html">Acompanhamento</a>
+        <a href="cegae-solicitacoes.html">Painel CEGAE</a>
+        <a href="portaria-saidas.html">Painel de Saídas</a>
+    </div>
+
+
+    <!-- conteudo principal -->
+    <main class="conteudo">
+
+        <p class="caminho">Início &gt; Controle de Saída de Alunos &gt; Painel de Saídas</p>
+        <h1>Painel de Saídas</h1>
+
+
+        <!-- filtros da portaria -->
+        <form class="filtros-portaria" action="portaria-saidas.html" method="get">
+
+            <input type="text" name="busca" placeholder="Busque por nome do aluno">
+
+            <span class="filtro">Todos os Dias</span>
+
+            <span class="filtro">Aguardando retirada</span>
+
+            <a class="botao botao-contorno" href="portaria-saidas.html">Atualizar</a>
+
+        </form>
+
+
+        <!-- saida do aluno 1 -->
+        <div class="cartao saida">
+
+            <div class="aluno">
+                <img src="img/avatar.svg" alt="Foto do aluno João Silva">
+                <div>
+                    <h2>João Silva</h2>
+                    <p>Matrícula: 2024101234</p>
+                    <p>Turma: 2º Ano</p>
+                </div>
+            </div>
+
+            <div class="saida-info">
+                <p><strong>Responsável:</strong> Maria Silva</p>
+                <p><strong>Horário previsto:</strong> 14h30</p>
+            </div>
+
+            <div class="saida-acao">
+                <input type="checkbox" id="confirmar-1" class="check-saida">
+
+                <span class="selo selo-aguardando-retirada">Aguardando retirada</span>
+                <span class="selo selo-confirmado">Saída confirmada</span>
+
+                <label for="confirmar-1" class="botao">Confirmar saída do aluno</label>
+            </div>
+
+        </div>
+
+
+        <!-- saida do aluno 2 -->
+        <div class="cartao saida">
+
+            <div class="aluno">
+                <img src="img/avatar.svg" alt="Foto da aluna Maria Almeida">
+                <div>
+                    <h2>Maria Almeida</h2>
+                    <p>Matrícula: 2024101198</p>
+                    <p>Turma: 3º Ano</p>
+                </div>
+            </div>
+
+            <div class="saida-info">
+                <p><strong>Responsável:</strong> Paulo Almeida</p>
+                <p><strong>Horário previsto:</strong> 16h00</p>
+            </div>
+
+            <div class="saida-acao">
+                <input type="checkbox" id="confirmar-2" class="check-saida">
+
+                <span class="selo selo-aguardando-retirada">Aguardando retirada</span>
+                <span class="selo selo-confirmado">Saída confirmada</span>
+
+                <label for="confirmar-2" class="botao">Confirmar saída do aluno</label>
+            </div>
+
+        </div>
+
+
+        <!-- saida do aluno 3 -->
+        <div class="cartao saida">
+
+            <div class="aluno">
+                <img src="img/avatar.svg" alt="Foto da aluna Fernanda Costa">
+                <div>
+                    <h2>Fernanda Costa</h2>
+                    <p>Matrícula: 2024101150</p>
+                    <p>Turma: 1º Ano</p>
+                </div>
+            </div>
+
+            <div class="saida-info">
+                <p><strong>Responsável:</strong> Rita Costa</p>
+                <p><strong>Horário previsto:</strong> 17h30</p>
+            </div>
+
+            <div class="saida-acao">
+                <input type="checkbox" id="confirmar-3" class="check-saida">
+
+                <span class="selo selo-aguardando-retirada">Aguardando retirada</span>
+                <span class="selo selo-confirmado">Saída confirmada</span>
+
+                <label for="confirmar-3" class="botao">Confirmar saída do aluno</label>
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

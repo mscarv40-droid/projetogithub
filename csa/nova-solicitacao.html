@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="CSA, Controle de Saída de Alunos, IFB, SUAP">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Nova Solicitação - CSA</title>
+</head>
+<body>
+
+    <!-- menu lateral -->
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-botao">☰</label>
+
+    <div class="menu">
+        <a href="index.html">Meus Alunos</a>
+        <a href="acompanhamento.html">Acompanhamento</a>
+        <a href="cegae-solicitacoes.html">Painel CEGAE</a>
+        <a href="portaria-saidas.html">Painel de Saídas</a>
+    </div>
+
+
+    <!-- conteudo principal -->
+    <main class="conteudo">
+
+        <!-- titulo da pagina -->
+        <div class="topo">
+
+            <div>
+                <p class="caminho">Início &gt; Controle de Saída de Alunos</p>
+                <h1>CSA - Controle de Saída de Alunos</h1>
+            </div>
+
+            <a class="botao botao-contorno" href="index.html">Voltar</a>
+
+        </div>
+
+
+        <!-- dados do aluno -->
+        <section class="cartao aluno">
+
+            <img src="img/avatar.svg" alt="Foto do aluno João Silva">
+
+            <div>
+                <h2>João Silva</h2>
+                <p>Curso: Técnico em Informática</p>
+                <p>Turma: 2º Ano</p>
+                <p>Matrícula: 2024101234</p>
+            </div>
+
+        </section>
+
+
+        <!-- formulario de solicitacao -->
+        <form class="cartao" action="acompanhamento.html" method="get">
+
+            <h2>Informações da Retirada</h2>
+
+            <!-- data e horario -->
+            <div class="campos">
+
+                <div>
+                    <label for="data">
+                        Data da Retirada<span>*</span>
+                    </label>
+
+                    <input type="date" name="data" id="data" required>
+                </div>
+
+                <div>
+                    <label for="horario">
+                        Horário da Retirada<span>*</span>
+                    </label>
+
+                    <input type="time" name="horario" id="horario" required>
+                </div>
+
+            </div>
+
+
+            <!-- motivo da retirada -->
+            <label for="motivo">
+                Motivo da Retirada<span>*</span>
+            </label>
+
+            <textarea name="motivo" id="motivo" placeholder="Descreva o motivo da retirada..." required></textarea>
+
+
+            <!-- aviso sobre solicitacoes emergenciais -->
+            <div class="aviso">
+
+                <p>
+                    <strong>Solicitação emergencial?</strong>
+                    Para pedidos com menos de 12 horas de antecedência, será necessário anexar um documento.
+                </p>
+
+            </div>
+
+
+            <!-- envio de documento -->
+            <label class="upload" for="documento">
+
+                <strong>Clique para selecionar um arquivo</strong>
+
+                <p>Formatos aceitos: PDF, JPG, PNG (máx. 5MB)</p>
+
+                <input type="file" name="documento" id="documento" accept=".pdf,.jpg,.jpeg,.png">
+
+            </label>
+
+
+            <!-- botoes do formulario -->
+            <div class="botoes-formulario">
+
+                <a class="botao botao-contorno" href="index.html">Cancelar</a>
+
+                <button class="botao" type="submit">
+                    Enviar Solicitação
+                </button>
+
+            </div>
+
+        </form>
+
+    </main>
+
+</body>
+</html>
